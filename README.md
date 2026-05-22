@@ -8,7 +8,7 @@
 
 ## 💫 About Me
 
-I'm a passionate **DevOps Engineer** with deep expertise in **Multi-Cloud Architecture** (Azure & AWS). Specialized in designing and implementing robust CI/CD pipelines using Azure DevOps and GitHub Actions. I have extensive hands-on experience with containerization, orchestration, and Infrastructure as Code. Proficient in automating repetitive DevOps tasks using Python scripting to drive efficiency and reliability.
+I'm a passionate **DevOps Engineer** with deep expertise in **Multi-Cloud Architecture** (Azure & AWS). Certified **AWS Solutions Architect** and **Azure Administrator (AZ-104)**. Specialized in designing and implementing robust CI/CD pipelines using Azure DevOps and GitHub Actions. I have extensive hands-on experience with containerization, orchestration, and Infrastructure as Code. Proficient in automating repetitive DevOps tasks using Python scripting to drive efficiency and reliability.
 
 - 🚀 **Cloud Platforms:** Azure, AWS
 - 🔧 **DevOps Expertise:** Azure DevOps, GitHub Actions, CI/CD Pipelines
@@ -42,6 +42,11 @@ I'm a passionate **DevOps Engineer** with deep expertise in **Multi-Cloud Archit
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white)
 
 ---
+
+## 🎓 Certifications
+
+![AWS Solutions Architect](https://img.shields.io/badge/AWS%20Solutions%20Architect-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Azure Administrator](https://img.shields.io/badge/Azure%20Administrator%20(AZ--104)-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
 
 ## 📊 GitHub Statistics
 
